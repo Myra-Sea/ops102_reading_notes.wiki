@@ -4,7 +4,7 @@
 
 **2. What are the two ways for spies to alter a computer’s hardware?**
 * _Interdiction_ is preferred by U.S. spy agencies and consists of manipulating devices as they’re in transit from manufacturer to customer. 
-* The other method involves seeding changes from the very beginning.
+* _Seeding_, on the other hand, starts instead at the very beginning of the hardware process, by developing a deep understanding of a product’s design, manipulating components at the factory, and ensuring that the doctored devices made it through the global logistics chain to the desired location.
 
 **3. Explain how the hack worked.**
 * In the case of the 2015 Chinese Elemental/Supermicro hardware hack, the chips told the device to communicate with one of several anonymous computers elsewhere on the internet that were loaded with more complex code, and also prepared the device’s operating system to accept this new code.  The access allowed attackers to alter how the device functioned, line by line, however the hackers wanted. 
