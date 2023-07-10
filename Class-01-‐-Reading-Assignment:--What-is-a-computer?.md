@@ -1,7 +1,6 @@
 
 **1. How is a hardware hack different than a software hack?**
-
-    * Answer
+* Answer
 
 **2. What are the two ways for spies to alter a computer’s hardware?**
     * Answer
