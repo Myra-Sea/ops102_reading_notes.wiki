@@ -1,15 +1,16 @@
 
 **1. How is a hardware hack different than a software hack?**
-* Hardware attacks are about access.  They can alter the core operating instructions that tell the server what to do as data move across a motherboard. They can injecting new coding instructions or alter the order of the instructions a CPU is meant to follow. Hardware hacks can therefore give access even to data inside of computers that have crashed or are turned off.
+* Hardware attacks are about access.  They are more difficult to pull off than software hacks and are potentially more devastating.  Hardware hacks can alter the core operating instructions that tell the server what to do as data move across a motherboard. They can injecting new coding instructions or alter the order of the instructions a CPU is meant to follow. Hardware hacks can therefore give access even to data inside of computers that have crashed or are turned off.
 
 **2. What are the two ways for spies to alter a computer’s hardware?**
-* Answer
+* _Interdiction_ is preferred by U.S. spy agencies and consists of manipulating devices as they’re in transit from manufacturer to customer. 
+* The other method involves seeding changes from the very beginning.
 
 **3. Explain how the hack worked.**
 * In the case of the 2015 Chinese Elemental/Supermicro hardware hack, the chips told the device to communicate with one of several anonymous computers elsewhere on the internet that were loaded with more complex code, and also prepared the device’s operating system to accept this new code.  The access allowed attackers to alter how the device functioned, line by line, however the hackers wanted. 
 
 **4. How were investigators able to trace the chips back to the source?**
-* Amazon Web Services hired a third-party company to scrutinize Elemental’s security, which led in late spring of 2015 to the Ontario third party company scrutinizing the servers that customers installed in their networks to handle the video compression. Those testers discovered a tiny microchip that wasn’t part of the boards’ original design, and reported its existence to U.S. intelligence community authorities.
+* Amazon Web Services hired a third-party company to scrutinize Elemental’s security, which led in late spring of 2015 to the Ontario third party company scrutinizing the servers that customers installed in their networks to handle the video compression. Those testers discovered a tiny microchip that wasn’t part of the boards’ original design, and reported its existence to U.S. intelligence community authorities.  Over the course of the 3 year investigation, it was discovered that the chips had been inserted at factories run by manufacturing subcontractors in China.
 
 
 ## Things I want to know more about
