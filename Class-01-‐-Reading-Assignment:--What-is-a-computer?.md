@@ -16,3 +16,5 @@
 
 ## Things I want to know more about
 Are there any of the microchips in any of the computers I own?
+How did the companies recover from the invasive theft?
+How did the affected companies respond to prevent something similar from happening again?  It sounds like AWS already had some good safeguards in place, but that Apple may not have.
