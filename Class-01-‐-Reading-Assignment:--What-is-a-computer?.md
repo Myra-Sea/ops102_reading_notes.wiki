@@ -1,10 +1,10 @@
 
 **1. How is a hardware hack different than a software hack?**
-* Hardware attacks are about access.  They are more difficult to pull off than software hacks and are potentially more devastating.  Hardware hacks can alter the core operating instructions that tell the server what to do as data move across a motherboard. They can injecting new coding instructions or alter the order of the instructions a CPU is meant to follow. Hardware hacks can therefore give access even to data inside of computers that have crashed or are turned off.
+* Hardware attacks are about access.  They are more difficult to pull off than software hacks and are potentially more devastating.  “Hardware is just so far off the radar, it’s almost treated like black magic,” said Joe Grand of Grand Idea Studio Inc.  Hardware hacks can alter the core operating instructions that tell the server what to do as data move across a motherboard. They can injecting new coding instructions or alter the order of the instructions a CPU is meant to follow. Hardware hacks can therefore give access even to data inside of computers that have crashed or are turned off.
 
 **2. What are the two ways for spies to alter a computer’s hardware?**
 * _Interdiction_ is preferred by U.S. spy agencies and consists of manipulating devices as they’re in transit from manufacturer to customer. 
-* _Seeding_, on the other hand, starts instead at the very beginning of the hardware manufacturing process, by developing a deep understanding of a product’s design, manipulating components at the factory, and ensuring that the doctored devices made it through the global logistics chain to the desired location.
+* _Seeding_, on the other hand, starts instead at the very beginning of the hardware manufacturing process, by developing a deep understanding of a product’s design, manipulating components at the factory, and ensuring that the doctored devices make it through the global logistics chain to the desired location.
 
 **3. Explain how the hack worked.**
 * In the case of the 2015 Chinese Elemental/Supermicro hardware hack, the chips told the device to communicate with one of several anonymous computers elsewhere on the internet that were loaded with more complex code, and also prepared the device’s operating system to accept this new code.  The access allowed attackers to alter how the device functioned, line by line, however the hackers wanted. 
