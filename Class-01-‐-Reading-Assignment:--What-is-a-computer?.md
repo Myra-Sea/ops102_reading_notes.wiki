@@ -1,12 +1,13 @@
 
 **1. How is a hardware hack different than a software hack?**
+
     * Answer
 
-**1. What are the two ways for spies to alter a computer’s hardware?**
+**2. What are the two ways for spies to alter a computer’s hardware?**
     * Answer
 
-**1. Explain how the hack worked.**
+**3. Explain how the hack worked.**
     * 
 
-**1. How were investigators able to trace the chips back to the source?**
+**4. How were investigators able to trace the chips back to the source?**
 
