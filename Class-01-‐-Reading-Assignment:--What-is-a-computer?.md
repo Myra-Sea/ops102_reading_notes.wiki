@@ -1,3 +1,4 @@
+Link to the quoted article:  https://www.bloomberg.com/news/features/2018-10-04/the-big-hack-how-china-used-a-tiny-chip-to-infiltrate-america-s-top-companies
 
 **1. How is a hardware hack different than a software hack?**
 * "Hardware attacks are about access."  They are more difficult to pull off than software hacks and are potentially more devastating.  _“Hardware is just so far off the radar, it’s almost treated like black magic,”_ said Joe Grand of Grand Idea Studio Inc.  Hardware hacks can alter the operating instructions of what a server is supposed to do as data move across a motherboard. They can introduce new coding instructions or alter the order of intended instructions the CPU was supposed to follow. Hardware hacks can therefore give access even to data inside of computers that have crashed or are turned off.
