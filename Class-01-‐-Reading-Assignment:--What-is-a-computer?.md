@@ -16,6 +16,9 @@
 
 ## Things I want to know more about
 Are there any of the microchips in any of the computers I own?
-How did the companies recover from the invasive theft?
-How did the affected companies respond to prevent something similar from happening again?  It sounds like AWS already had some good safeguards in place, but that Apple may not have.  It sounds like not much is known by outsiders about the effect on Apple.
-Since not much has been released (and therefore not much investigated) concerning the effects on Apple, are Apple products still vulnerable?
+
+How did the companies recover from the invasive theft?  The article says that Amazon monitored for awhile what the microchips were doing and then sold the infrastructure off, and that Apple replaced all of their servers within their business centers, but I'm curious how the companies were able to absorb/bounce back from the affect on everything they do, including their contracts.  It sounds like Supermicro was hit hardest, due to the loss of their customers, but since they were the biggest supplier I wonder what sort of alternatives the customers were able to replace them with.
+
+How did the affected companies respond to prevent something similar from happening again?  As the Bloomberg article says, _"No commercially viable way to detect attacks like the one on Supermicro’s motherboards has emerged—or has looked likely to emerge. Few companies have the resources of Apple and Amazon, and it took some luck even for them to spot the problem."_  It sounds like AWS already had some good safeguards in place, but that Apple may not have.  In fact, it sounds like Apple sort of shot themselves in the foot by having farmed so much out to overseas suppliers over the years.  It sounds like not much is known by outsiders about the effect on Apple.
+
+Since not much has been released (and therefore not much investigated) concerning the effects on Apple, are everyday Apple products that still have the microchips inside them vulnerable somehow to future attacks?
