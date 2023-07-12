@@ -1,5 +1,4 @@
-
-Even though we have graphical interfaces, the text interface of Linux's Command Line is still used today because 
+All versions of Linux systems contain a command line interface.  Despite the modern existence of graphical interfaces, the manually typed text interface of Linux's command line is still used today due to its speed and efficiency.  Commands that use abbreviations take less time to type than full words do.  Additionally, text-only systems require less memory and processing demands, thereby making it possible for the system to have lighter resource needs. Therefore, professional computer specialists use text interfaces to quickly accomplish their tasks.  Learning to use one is essential to being employed in the industry.  Since Linux is the most widespread operating system within the computer programming world it makes sense to learn its command line system.
 
 ##  Multiple Terms That Are All Used to Refer to the Linux Command Line:
 * **Shell**
@@ -9,13 +8,18 @@ Even though we have graphical interfaces, the text interface of Linux's Command 
 * **Command Prompt** 
 * **CLI** (stands for Command Line Interface)
 
+<br><br>
+
+
+"Terminal" is one of the oldest of these terms, since it originated in the 1960s and '70s within the Unix operating system to refer to a keyboard and screen combination that connected to the mainframe computers.  The term "shell" came about to refer to the single master program that would launch the programmed commands.
+
 <Br><Br> 
 
-## Related Terminology:
+## Some Terminology That's Related to the Linux Command List Below:
 
-Relative Path:
+Relative Path:  A relative command only makes sense relative to your current working directory.  Therefore, the result will change depending on which directory you are located in at the time you type it.
 
-Absolute Path:
+Absolute Path:  No matter what your current working directory is, when you type an absolute command it will always follow the same path and therefore always have the same end result.  Two examples are starting a line with the forward slash and the command "cd."  
 
 
 <br><br>
