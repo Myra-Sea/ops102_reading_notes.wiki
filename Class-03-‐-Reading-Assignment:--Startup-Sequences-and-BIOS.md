@@ -2,7 +2,7 @@
 
 ***
 
-Familiarity with BIOS is important to computer industry professionals, especially within IT support roles, because of the low-level, basic information it can provide about how a computer is functioning.  The important role it plays in a computer's configuration makes it a building block subject matter for any professional education about manipulating computers.
+Familiarity with BIOS is important to computer industry professionals, especially within IT support roles, because of the low-level, basic information it can provide about how a computer is functioning.  The important role it plays in a computer's configuration makes it a building block subject matter for any professional education about manipulating computers, including when hacking them.  Access to the BIOS allows major changes to fundamental processes within the computer.  For example, within BIOS, motherboard features can be disables or changes can be made to the firmware software that control the hardware. Familiarity with the booting process allows for manipulations such as erasing passwords via resetting the CMOS memory (removing the battery or using the jumper).  Additionally, the need for a password to access certain features can be set up within BIOS, and a secure boot can be accessed thru BIOS to avoid any malware and other unauthorized software that might have infected a computer.  Virtualization can also be enabled within the BIOS, allowing for remote control of a virtual copy of that computer.
 
 <br><Br>
 
@@ -35,7 +35,7 @@ _**CMOS**_ = Complementary Metal-Oxide-Semiconductor
 <br><br>
 
 ### What Happens During a Computer's Booting Up Process
-The electricity from the wall flows to the CPU, which converts it and redistributes it to everything else attached to the motherboard, including the CMOS battery.  The CMOS battery powers the BIOS, which performs all of the fundamental system checks and processes.  Those include checking the status of the power supply to the computer, checking the status/presence of essential internal components, checking the status/presence of external peripheral devices (for example, a keyboard or mouse), loading the device drivers, locating the operating system, and storing the operating system in RAM.  If everything checks out fine, then the BIOS starts the computer's operating system.  The booting process ends once the operating system is fully operating on its own.
+The electricity from the wall flows to the CPU, which converts it and redistributes it to everything else attached to the motherboard, including the CMOS battery.  The CMOS battery powers the BIOS, which performs all of the fundamental system checks and processes.  Those include checking the status of the power supply to the computer, checking the status/presence of essential internal components, checking the status/presence of external peripheral devices (for example, a keyboard or mouse), loading the device drivers, locating the operating system, and storing the operating system in RAM.  If everything checks out fine, then the BIOS starts the computer's operating system.  The booting process ends once the operating system is fully operating on its own.  It is the operating system that provides the log in screen and desktop GUI to the user.
 
 There are two possible boot modes:
 
@@ -48,6 +48,11 @@ The type of motherboard being used will determine which mode to use, but it is o
 <Br><Br>
 
 ### Things I want to know more about
+
+What was the information about the start up sequence of a computer that the Future Learn link was supposed to teach us?  The webpage linked to within the assignment comes up as empty other than a message saying "There has been a critical error on this website."
+
+The Boot Prowler lemming sprite (and the simple words) seen in the assigned video are adorable as a harmless seeming example of how a virus can be spread.  The mechanics appear as if it might be a very simple virus for the creator to have made.  The video makes me curious to learn more about how that virus was written.
+
 
 <br><Br>
 
