@@ -26,23 +26,30 @@ _**CMOS**_ = Complementary Metal-Oxide-Semiconductor
 ### Related Terminology
 **_Firmware_** = Low-level language (example: C) software stored in non-volatile memory chips.  It serves as the permanent, fundamental level operating system to provide lowest level control and function specific to the hardware platform being used.  It is the essential set of instructions the computer uses when booting up and controlling device drivers and prioritizing power management.  Since it is specific to the device's hardware, it is supplied by the device manufacturer.
 
-**_CMOS memory chip_** = A chip on the motherboard that stores the tiny amount of memory needed for the BIOS.  That content consists of the current time/date, the types of disc drives installed and other basic hardware components/settings (for example, the processing power or the amount of RAM memory installed), and the booting up sequence.  This CMOS memory can be wiped clean and reset by removing/reinserting the CMOS battery.
+**_CMOS memory chip_** = A chip on the motherboard that stores the tiny amount of memory needed for the BIOS.  That content consists of the current time/date, the types of disc drives installed and other basic hardware components/settings (for example, the processing power or the amount of RAM memory installed), and the booting up sequence.  The CMOS memory would be volatile without the CMOS battery.  Therefore, the CMOS memory can be wiped clean and reset simply by removing/reinserting (i.e. replacing) the CMOS battery.
 
-**_CMOS battery_** = A battery that enables the CMOS chip to store the BIOS settings as non-volatile memory because it (this battery) provides power to the CMOS chip even when the computer is switched off. 
+**_CMOS battery_** = A flat, coin-shaped battery that enables the CMOS memory chip to store the BIOS settings as non-volatile memory because it (this battery) provides power to the CMOS chip even when the computer is switched off. The computer can not function, can't turn on, without a CMOS battery.
+
+**_CMOS jumper_** = A small, 3 pin switch-like device on the motherboard near the CMOS battery.  It has a plastic cap labelled "Clear" or "Reset" or an equivalent word. The CMOS jumper can be used to reset the CMOS memory without removing the CMOS battery.  Doing so involves moving the jumper from one set of pins to another and is usually outlined in detail within a motherboards manual.
 
 <br><br>
 
 ### What Happens During a Computer's Booting Up Process
+The electricity from the wall flows to the CPU, which converts it and redistributes it to everything else attached to the motherboard, including the CMOS battery.  The CMOS battery powers the BIOS, which performs all of the fundamental system checks and processes.  Those include checking the status of the power supply to the computer, checking the status/presence of essential internal components, checking the status/presence of external peripheral devices (for example, a keyboard or mouse), loading the device drivers, locating the operating system, and storing the operating system in RAM.  If everything checks out fine, then the BIOS starts the computer's operating system.  The booting process ends once the operating system is fully operating on its own.
 
 There are two possible boot modes:
 
-UEFI
+1. Legacy
 
-Legacy
+1. UEFI
 
-The type of motherboard being used will determine which mode to use, but it is oftentimes the UEFI mode, since that is the newest, most modern mode.  Toggling between the two modes can sometimes fix compatibility problems.
+The type of motherboard being used will determine which mode to use, but it is oftentimes the UEFI mode, since that is the newest, most modern mode.  Toggling between the two modes within BIOS can sometimes fix compatibility problems.
 
 <Br><Br>
+
+### Things I want to know more about
+
+<br><Br>
 
 ### Links to Related Webpages & Videos
 * [Learn Computer Science - BIOS and CMOS](https://www.learncomputerscienceonline.com/bios/)
