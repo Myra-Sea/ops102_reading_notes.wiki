@@ -1,5 +1,7 @@
 All versions of Linux systems contain a command line interface.  Despite the modern existence of graphical interfaces, the manually typed text interface of Linux's command line is still used today due to its speed and efficiency.  Commands that use abbreviations take less time to type than full words do.  Additionally, text-only systems require less memory and processing demands, thereby making it possible for the system to have lighter resource needs. Therefore, professional computer specialists use text interfaces to quickly accomplish their tasks.  Learning to use one is essential to being employed in the industry.  Since Linux is the most widespread operating system within the computer programming world it makes sense to learn its command line system.
 
+<br>
+
 ##  Multiple Terms That Are All Used to Refer to the Linux Command Line:
 * **Shell**
 * **Terminal**
@@ -17,14 +19,14 @@ All versions of Linux systems contain a command line interface.  Despite the mod
 
 ## Some Terminology That's Related to the Linux Command List Below:
 
-Relative Path:  A relative command only makes sense relative to your current working directory.  Therefore, the result will change depending on which directory you are located in at the time you type it.
+**Relative Path:** A relative command only makes sense relative to your current working directory.  Therefore, the result will change depending on which directory you are located in at the time you type it.
 
-Absolute Path:  No matter what your current working directory is, when you type an absolute command it will always follow the same path and therefore always have the same end result.  Two examples are starting a line with the forward slash and the command "cd."  
+**Absolute Path:**  No matter what your current working directory is, when you type an absolute command it will always follow the same path and therefore always have the same end result.  Two examples are starting a line with the forward slash and the command "cd."  
 
 
 <br><br>
 
-## Some Common Linux Commands:
+## Some Common Commands Used in Linux's Terminal:
 
     pwd
 Shows which directory the user is currently in.  The abbreviation stands for "print working directory."
@@ -81,11 +83,17 @@ Displays username
 
 
 
+Linux es una familia de sistemas operativos gratuitos de código-abierto similares, e inspirados en, Unix. El primer sistema operativo Linux se introdujo al mundo en Septiembre de 1991.
+
+...Ohyay alsoyay:
+01001100 01101001 01101110 01110101 01111000 00100000 01101001 01110011 00100000 01100101 01111000 01110100 01110010 01100101 01101101 01100101 01101100 01111001 00100000 01110000 01101111 01110000 01110101 01101100 01100001 01110010 00100000 01110111 01101111 01110010 01101100 01100100 01110111 01101001 01100100 01100101 00100000 01100001 01101101 01101111 01101110 01100111 00100000 01100011 01101111 01101101 01110000 01110101 01110100 01100101 01110010 00100000 01110000 01110010 01101111 01100111 01110010 01100001 01101101 01101101 01100101 01110010 01110011
 
 <Br><br>
 
 ## Links to Sources:
 [The Linux Command Line for Beginners](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview)
+
+[Text to Binary Converter](https://www.rapidtables.com/convert/number/ascii-to-binary.html)
 
 <br>
 
