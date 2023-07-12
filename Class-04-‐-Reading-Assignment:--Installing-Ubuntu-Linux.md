@@ -8,11 +8,11 @@ Ubuntu is a Linux operating system created by Canonical Ltd.  It is popular due 
 
 Since the LTS version stays the same as long as possible, it should be installed by anyone who doesn't want to constantly upgrade their operating system (instead of using the regular Ubuntu releases which come out every 6 months and are only supported for about 9 months).
 
-GNOME is the default desktop environment for Ubuntu.  The Ubuntu GNOME Shell is a graphical display within it.  Selecting the "Activities" icon in the upper-left corner allows users to see what's currently running, switch workspaces, and search thru apps, files, and download choices. Selecting the "Applications" icon at the lower-left corner of the screen allows users to switch between apps.  Pressing the "Network" icon on the top panel allows users to connect to the internet.
+GNOME is the default desktop environment for Ubuntu.  The Ubuntu GNOME Shell is a graphical display within it.
 
-The Synaptic tool is used within Ubuntu Software to install software.
+A few standard parts of the GUI of note:  Selecting the "Activities" icon in the upper-left corner allows users to see what's currently running, switch workspaces, and search thru apps, files, and download choices. Selecting the "Applications" icon at the lower-left corner of the screen allows users to switch between apps.  Pressing the "Network" icon on the top panel allows users to connect to the internet.  The Synaptic tool can be used within Ubuntu Software to install software.
 
-However, Linux is well known for its command line interface instead, among computer industry professionals.  It allows advanced users a highly customizable and flexible environment to work within. The Linux command line interface is a text-based environment that is used to execute commands.  Due to the shared Unix origin, the commands are the same as the commands used within a MacOS terminal.  Using the Linux command line allows for automation, scripting, and remote administration.
+However, Linux is well known for its command line interface, instead, among computer industry professionals.  The command line is what **we** should use to install software within Linux instead of a GUI.  It allows advanced users a highly customizable and flexible environment to work within. The Linux command line interface is a text-based environment that is used to execute commands.  Due to the shared Unix origin, the commands are the same as the commands used within a MacOS terminal.  Using the Linux command line allows for automation, scripting, and remote administration.
 
 ### Links to My Sources:
 [The Complete Beginner's Guide to Ubuntu Linux](https://web.archive.org/web/20220312030901/https://www.lifewire.com/beginners-guide-to-ubuntu-2205722)
@@ -26,3 +26,7 @@ However, Linux is well known for its command line interface instead, among compu
 ### Things I want to know more about:
 
 Ubuntu Unity Dash was mentioned as a predecessor to Ubuntu GNOME, and so I'm curious to learn more about what it was/is like.
+
+I feel as if there is still a huge amount of things to learn about using the Linux GUI, as well.
+
+Plus, of course, the need to become more familiar and comfortable with its command line prompts.
