@@ -30,7 +30,7 @@ _**CMOS**_ = Complementary Metal-Oxide-Semiconductor
 
 **_CMOS battery_** = A flat, coin-shaped battery that enables the CMOS memory chip to store the BIOS settings as non-volatile memory because it (this battery) provides power to the CMOS chip even when the computer is switched off. The computer can not function, can't turn on, without a CMOS battery.
 
-**_CMOS jumper_** = A small, 3 pin switch-like device on the motherboard near the CMOS battery.  It has a plastic cap labelled "Clear" or "Reset" or an equivalent word. The CMOS jumper can be used to reset the CMOS memory without removing the CMOS battery.  Doing so involves moving the jumper from one set of pins to another and is usually outlined in detail within a motherboards manual.
+**_CMOS jumper_** = A small, 3 pin switch-like device on the motherboard near the CMOS battery.  It has a plastic cap labelled "Clear" or "Reset" or an equivalent word. The CMOS jumper can be used to reset the CMOS memory without removing the CMOS battery.  Doing so involves moving the jumper from one set of pins to another.  The process is usually outlined in detail within a motherboard's instruction manual.
 
 <br><br>
 
