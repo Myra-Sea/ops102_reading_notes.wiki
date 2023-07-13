@@ -81,12 +81,16 @@ Displays username
 
 ## **Homework Assignment:  Explain what Linux is, using anything except English:**
 
-[----------------------whatis------------------------------](https://media.signbsl.com/videos/asl/deaftec/mp4/1010.mp4)
+![Image of the Linux penguin laying down](https://github.com/Myra-Sea/ops102_reading_notes/blob/main/Public-Domain_LinuxPenguin-159784_1280.jpg)
+
+[---------------------- whatis 🧏 ------------------------------](https://media.signbsl.com/videos/asl/deaftec/mp4/1010.mp4)
 
 Linux es una familia de sistemas operativos gratuitos de código-abierto similares, e inspirados en, Unix. El primer sistema operativo Linux se introdujo al mundo en Septiembre de 1991.
 
 ...Hoyay, lsoyay:
 01001100 01101001 01101110 01110101 01111000 00100000 01101001 01110011 00100000 01100101 01111000 01110100 01110010 01100101 01101101 01100101 01101100 01111001 00100000 01110000 01101111 01110000 01110101 01101100 01100001 01110010 00100000 01110111 01101111 01110010 01101100 01100100 01110111 01101001 01100100 01100101 00100000 01100001 01101101 01101111 01101110 01100111 00100000 01100011 01101111 01101101 01110000 01110101 01110100 01100101 01110010 00100000 01110000 01110010 01101111 01100111 01110010 01100001 01101101 01101101 01100101 01110010 01110011
+
+![Image of a personal computer set up with graphics showing on its two computer monitors.  One of the monitors shows an eyeball staring back at the viewer](https://github.com/Myra-Sea/ops102_reading_notes/blob/main/FREE-PUBLIC-DOMAIN_kobo-Graphic-workstation-2948062726.jpg)
 
 <Br><br>
 
@@ -94,7 +98,3 @@ Linux es una familia de sistemas operativos gratuitos de código-abierto similar
 [The Linux Command Line for Beginners](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview)
 
 [Text to Binary Converter](https://www.rapidtables.com/convert/number/ascii-to-binary.html)
-
-<br>
-
-## Things I want to know more about:
