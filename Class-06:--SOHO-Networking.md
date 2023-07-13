@@ -1,4 +1,4 @@
-
+## Answers to Class 6 Reading Assignment's Homework Questions:
 
 **What makes the Linksys WRT54GL famous?**
 
