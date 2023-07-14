@@ -1,3 +1,8 @@
+The secure transfer of data between devices is paramount within all sectors of the computer industry.  The use of SSH Protocols allows for peace of mind when remotely accessing, transferring, and controlling sensitive content.
+
+Windows is the most popular operating system used in the world and therefore being able to remotely access Windows devices is an important tool within the digital age.  On a related note to that, Windows products are also the most common target of remote security attacks.  Therefore, a firm understanding of how to remotely access Windows devices is important to many different types of computer industry professionals, both cybersecurity, IT, and coding professionals.
+
+
 ## Answers to the Homework Questions:
 **What is the Secure Shell (SSH) Protocol?**
 
