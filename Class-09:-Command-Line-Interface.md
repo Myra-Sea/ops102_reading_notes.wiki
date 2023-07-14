@@ -35,7 +35,3 @@ Answer:  A Windows 10 and Windows 11 terminal application.  [Wikipedia](https://
 
 ## Link to Assigned Reading:
 [Command Prompt: What it is and how to use it](https://www.lifewire.com/command-prompt-2625840)
-
-<br><br>
-
-## Things I want to know more about
