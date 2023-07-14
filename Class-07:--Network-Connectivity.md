@@ -1,4 +1,4 @@
-## Assigned Questions:
+## Answers to the Homework Questions:
 What is the Secure Shell (SSH) Protocol?
 
 What are the typical uses of the SSH protocol?
